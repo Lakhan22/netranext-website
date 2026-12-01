@@ -1019,7 +1019,7 @@ $$('.faq details').forEach(d => d.addEventListener('toggle', () => { if (d.open)
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify(data)
+        body: JSON.stringify(Object.assign(data, { elapsedMs: Date.now() - started }))
       });
       if (!res.ok) throw new Error('Server responded ' + res.status);
       form.classList.add('sent');
