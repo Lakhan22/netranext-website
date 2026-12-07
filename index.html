@@ -24,19 +24,92 @@
   "@graph": [
     {
       "@type": "Organization",
+      "@id": "https://netranext.com/#organization",
       "name": "NetraNext",
       "url": "https://netranext.com/",
-      "logo": "https://netranext.com/og-image.png"
+      "logo": "https://netranext.com/og-image.png",
+      "description": "NetraNext is an AI-powered field workforce management platform for ERPNext HRMS: face-verified attendance, group check-in, GPS tracking and automated travel expense claims.",
+      "sameAs": []
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://netranext.com/#website",
+      "url": "https://netranext.com/",
+      "name": "NetraNext",
+      "publisher": { "@id": "https://netranext.com/#organization" },
+      "inLanguage": "en",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://netranext.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://netranext.com/#app",
       "name": "NetraNext",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Android, Web",
       "description": "AI face-verified attendance, geofenced check-in, group attendance for non-smartphone workers, GPS trip tracking, AI odometer reading and automatic expense claims — synced with ERPNext HRMS.",
       "url": "https://netranext.com/",
       "featureList": "Face recognition attendance, Geofenced check-in, Group attendance, Live GPS tracking, Trip tracking, Odometer OCR, Expense claims, ERPNext HRMS integration",
+      "audience": { "@type": "Audience", "audienceType": "Companies with field and off-site workforces: construction, field services, logistics, manufacturing, telecom, healthcare, facility management" },
       "offers": { "@type": "Offer", "availability": "https://schema.org/PreOrder" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://netranext.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does it work for workers without smartphones?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. A supervisor or manager uses group attendance mode to capture attendance for many workers from a single device, using one group photo. AI face detection identifies each worker individually." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is ERPNext required?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. NetraNext is designed for ERPNext HRMS. Employee data, face profiles, attendance and expense claims all sync with your Frappe HR / ERPNext instance, including employee–user mapping." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it track travel distance automatically?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. It records trip time, route and distance, and captures start/end odometer readings with photos. AI OCR reads the values automatically, and admins can configure whether readings are editable or read-only." }
+        },
+        {
+          "@type": "Question",
+          "name": "How does it stop proxy attendance?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Every check-in requires AI face verification inside a geofenced work location. Out-of-geofence check-ins go to a manager approval queue, and failed verifications are flagged for review." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can managers see attendance in real time?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. A live tracking map shows real-time locations of all field employees, with dashboards for attendance, active trips and field activity, plus approval queues for check-ins and expenses." }
+        },
+        {
+          "@type": "Question",
+          "name": "What do employees get in the app?",
+          "acceptedAnswer": { "@type": "Answer", "text": "One-tap attendance, shift reminders with snooze and custom alarm sounds, scheduled trips and reminders, automatic trip tracking based on attendance, odometer photo capture, expense claims and a ToDo list of assigned tasks." }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://netranext.com/#how-it-works",
+      "name": "How NetraNext field attendance works",
+      "description": "From employee registration to ERPNext sync in four steps.",
+      "step": [
+        { "@type": "HowToStep", "position": 1, "name": "Register employees", "text": "Employee details and face profiles sync from ERPNext HRMS." },
+        { "@type": "HowToStep", "position": 2, "name": "Verify the face", "text": "Employees check in through the mobile app with face detection inside the geofence." },
+        { "@type": "HowToStep", "position": 3, "name": "Capture GPS & travel", "text": "Trips, routes and odometer readings are recorded automatically." },
+        { "@type": "HowToStep", "position": 4, "name": "Sync to ERPNext", "text": "Attendance and claims land in ERPNext instantly." }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://netranext.com/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://netranext.com/" }
+      ]
     }
   ]
 }

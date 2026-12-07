@@ -1,0 +1,31 @@
+# NetraNext
+
+> NetraNext is an AI-powered field workforce management platform built on ERPNext HRMS (Frappe). It provides face-verified mobile attendance, group attendance for workers without smartphones, geofenced check-in, live GPS tracking, automated trip and odometer tracking, and distance-based travel expense claims — all synced directly with ERPNext.
+
+NetraNext is designed for companies whose employees work outside the office: construction, field services, logistics, manufacturing, telecom, healthcare, and facility management.
+
+## What it does
+
+- **AI Face Detection attendance**: employees check in/out from their mobile device; AI face verification prevents proxy attendance.
+- **Group Attendance**: a supervisor captures one group photo on a single device and every worker is identified and checked in individually — for crews without smartphones.
+- **Geofenced check-in**: presence is verified at configured work locations; out-of-geofence check-ins go to a manager approval queue.
+- **Travel monitoring**: trip time, route and distance are tracked automatically; start/end odometer readings are captured by photo and read with AI OCR.
+- **Travel & expense management**: ERPNext expense claims are generated automatically from trip distance and kilometre rates, with route, duration and odometer photos attached.
+- **Real-time dashboard**: live map of field employees, attendance dashboards, active trips, approval queues.
+- **Employee mobile app**: one-tap attendance, shift reminders with snooze, scheduled trips, leave applications, holiday calendar.
+- **ERPNext integration**: employee records, face profiles, attendance and expense claims sync with Frappe HR / ERPNext HRMS.
+
+## How it works
+
+1. Employee details and face profiles sync from ERPNext HRMS.
+2. Employees check in via the mobile app using AI face detection inside a geofence.
+3. GPS location, trips, routes and odometer readings are captured automatically.
+4. Attendance records and expense claims sync instantly with ERPNext.
+
+## Key facts
+
+- Website: https://netranext.com/
+- Platform: Android mobile app + web dashboard
+- Core dependency: ERPNext HRMS (Frappe)
+- Demo: https://netranext.com/#demo
+- Sitemap: https://netranext.com/sitemap.xml
